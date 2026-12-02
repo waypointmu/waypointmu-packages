@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/itsnotyoutoday/waypointmu-packages/schema/keys.schema.json",
+  "title": "WaypointMU registry keys",
+  "description": "The registry's public keys. Exactly one has role current (it signs manifest.json); next is pinned in clients for the next rotation.",
+  "type": "object",
+  "required": ["registry"],
+  "additionalProperties": false,
+  "properties": {
+    "registry": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "ed25519", "since", "role"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9.-]*$" },
+          "ed25519": { "type": "string", "pattern": "^[A-Za-z0-9+/]{43}=$" },
+          "since": { "type": "string", "format": "date" },
+          "role": { "enum": ["current", "next"] },
+          "until": { "type": "string", "format": "date" },
+          "revoked": { "type": "boolean" }
+        }
+      },
+      "contains": { "properties": { "role": { "const": "current" } }, "required": ["role"] },
+      "minContains": 1,
+      "maxContains": 1
+    }
+  }
+}

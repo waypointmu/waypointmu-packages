@@ -16,3 +16,7 @@ The design is `docs/design/11-package-repository.md` in [waypointmu](https://git
 ## Status
 
 Empty until the first packages have signed releases. The first two planned entries are `cmcp-0.2` (the CMCP 0.2 interpreter, also built into every WaypointMU build) and `object-editor` (the MUSH object editor as a QuickJS extension). The registry keys are in `keys.json` (`current` signs; `next` is pinned in clients for the next rotation). `manifest.json.sig` is signed with the current key. After a merge to main, the `sign` workflow re-signs in the protected `registry-signing` environment, once its `REGISTRY_SIGNING_KEY` secret is set.
+
+## Checking locally
+
+`make check` validates `manifest.json` and `keys.json` against their schemas (`schema/`), with unique package ids and exactly one current key. `make verify` also checks `manifest.json.sig` against the current key. Run both before pushing; nothing here relies on CI.
