@@ -1,5 +1,37 @@
 {
   "schema": 1,
-  "updated": "2026-12-02T00:00:00Z",
-  "packages": []
+  "updated": "2026-12-02T23:55:08Z",
+  "packages": [
+    {
+      "id": "tf-lib",
+      "title": "TinyFugue library",
+      "summary": "The unmodified TinyFugue standard library (lib/tf) for wpmu and the WaypointMU Client",
+      "kind": "library",
+      "lang": "tf",
+      "owner": {
+        "name": "itsnotyoutoday",
+        "url": "https://github.com/itsnotyoutoday"
+      },
+      "keys": [
+        {
+          "id": "registry-2026",
+          "ed25519": "UWSO44+4okDVEt+J5hFfHgiCPk1RI871hebehFo1k0g=",
+          "since": "2026-12-02"
+        }
+      ],
+      "source": {
+        "manifest": "https://raw.githubusercontent.com/itsnotyoutoday/waypointmu-libs/main/tf-lib/owner.json"
+      },
+      "builtin": false,
+      "games": [],
+      "tags": [
+        "tf",
+        "library"
+      ],
+      "licence": "GPL (TinyFugue)",
+      "homepage": "https://github.com/itsnotyoutoday/waypointmu-libs/tree/main/tf-lib",
+      "status": "active",
+      "yanked": []
+    }
+  ]
 }
