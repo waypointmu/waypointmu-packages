@@ -1,0 +1,32 @@
+name: sign
+# Signs manifest.json after a merge to main. Runs in the protected "registry-signing" environment,
+# so a maintainer approves every run; the private key is the REGISTRY_SIGNING_KEY secret there.
+on:
+  push:
+    branches: [main]
+    paths: [manifest.json]
+permissions:
+  contents: write
+jobs:
+  sign:
+    runs-on: ubuntu-latest
+    environment: registry-signing
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.24"
+      - run: go install github.com/itsnotyoutoday/waypointmu/cmd/wpmupkg@v0.0.2
+      - name: sign and verify
+        env:
+          KEY: ${{ secrets.REGISTRY_SIGNING_KEY }}
+        run: |
+          umask 077; printf '%s\n' "$KEY" > "$RUNNER_TEMP/k"
+          wpmupkg sign -key "$RUNNER_TEMP/k" -id registry-2026 manifest.json
+          rm -f "$RUNNER_TEMP/k"
+          wpmupkg verify -pub "$(python3 -c 'import json;print([k for k in json.load(open("keys.json"))["registry"] if k["role"]=="current"][0]["ed25519"])')" manifest.json
+      - name: commit the signature
+        run: |
+          git config user.name "waypointmu-registry"; git config user.email "registry@users.noreply.github.com"
+          git add manifest.json.sig
+          git diff --cached --quiet || { git commit -m "Sign manifest.json"; git push; }

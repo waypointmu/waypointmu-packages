@@ -1,3 +1,16 @@
 {
-  "registry": []
+  "registry": [
+    {
+      "id": "registry-2026",
+      "ed25519": "UWSO44+4okDVEt+J5hFfHgiCPk1RI871hebehFo1k0g=",
+      "since": "2026-12-02",
+      "role": "current"
+    },
+    {
+      "id": "registry-next-2027",
+      "ed25519": "8GUAHuCU1ZQOfc2L6gDBdwBAsn7vfZ5Z9ytgFVD2XUo=",
+      "since": "2026-12-02",
+      "role": "next"
+    }
+  ]
 }
