@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/itsnotyoutoday/waypointmu-packages/schema/manifest.schema.json",
+  "title": "WaypointMU registry manifest",
+  "type": "object",
+  "required": ["schema", "updated", "packages"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": { "const": 1 },
+    "updated": { "type": "string", "format": "date-time" },
+    "packages": { "type": "array", "items": { "$ref": "#/$defs/package" } }
+  },
+  "$defs": {
+    "key": {
+      "type": "object",
+      "required": ["id", "ed25519", "since"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9.-]*$" },
+        "ed25519": { "type": "string", "pattern": "^[A-Za-z0-9+/]{43}=$" },
+        "since": { "type": "string", "format": "date" },
+        "until": { "type": "string", "format": "date" },
+        "revoked": { "type": "boolean" }
+      }
+    },
+    "package": {
+      "type": "object",
+      "required": ["id", "title", "summary", "kind", "lang", "owner", "keys", "source", "licence", "status"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9.-]*$" },
+        "title": { "type": "string", "minLength": 1 },
+        "summary": { "type": "string", "minLength": 1 },
+        "kind": { "enum": ["extension", "world-package", "mpackage"] },
+        "lang": { "enum": ["js", "lua", "tf"] },
+        "owner": {
+          "type": "object", "required": ["name"], "additionalProperties": false,
+          "properties": { "name": { "type": "string" }, "url": { "type": "string", "format": "uri" } }
+        },
+        "keys": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/key" } },
+        "source": {
+          "type": "object", "required": ["manifest"], "additionalProperties": false,
+          "properties": { "manifest": { "type": "string", "pattern": "^https://" } }
+        },
+        "builtin": { "type": "boolean" },
+        "games": { "type": "array", "items": { "type": "string" } },
+        "tags": { "type": "array", "items": { "type": "string" } },
+        "licence": { "type": "string" },
+        "homepage": { "type": "string", "format": "uri" },
+        "status": { "enum": ["active", "deprecated", "pulled"] },
+        "yanked": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

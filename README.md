@@ -1,0 +1,18 @@
+# waypointmu-packages
+
+The WaypointMU package registry: one signed list of where packages live. Owners host and update their own packages; this repository only says where each one is and which keys may sign it.
+
+- `manifest.json`: every package, its owner, its signing keys and the URL of the owner's own manifest.
+- `manifest.json.sig`: our signature over the exact bytes, written by CI on merge.
+- `keys.json`: the registry's current and next public keys.
+- `schema/`: JSON Schema for `manifest.json` (owner manifests to follow).
+
+A new release never needs a pull request here: the owner updates their own manifest. Pull requests are for a new package, a host move, a key rotation or revocation, and pulling a package or a version.
+
+The client checks the registry signature, then the owner manifest's signature against the key pinned here, then each file's sha256, shows the permissions, and installs into the sandbox. Packages arrive as a `.wpk` release (tar+zstd) or as plain files at a pinned commit.
+
+The design is `docs/design/11-package-repository.md` in [waypointmu](https://github.com/itsnotyoutoday/waypointmu).
+
+## Status
+
+Empty until the first packages have signed releases. The first two planned entries are `cmcp-0.2` (the CMCP 0.2 interpreter, also built into every WaypointMU build) and `object-editor` (the MUSH object editor as a QuickJS extension). The registry key is not generated yet, so `manifest.json.sig` is not written and CI only validates the schema.

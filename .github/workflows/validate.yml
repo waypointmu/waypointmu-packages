@@ -1,0 +1,29 @@
+name: validate
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  schema:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "jsonschema[format]==4.23.0"
+      - name: manifest.json matches the schema, ids are unique
+        run: |
+          python - <<'PY'
+          import json, sys, jsonschema
+          m = json.load(open("manifest.json"))
+          s = json.load(open("schema/manifest.schema.json"))
+          jsonschema.Draft202012Validator(s, format_checker=jsonschema.FormatChecker()).validate(m)
+          ids = [p["id"] for p in m["packages"]]
+          dup = {i for i in ids if ids.count(i) > 1}
+          if dup: sys.exit(f"duplicate ids: {sorted(dup)}")
+          print(f"ok: {len(ids)} packages")
+          PY
+# Still to add (docs/design/11-package-repository.md, "CI"): fetch and verify each changed entry's
+# owner manifest and newest package; sign manifest.json on merge from a protected environment once
+# the registry key exists; the nightly check that opens an issue per failing package.
