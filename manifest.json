@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-03T06:05:04Z",
+  "updated": "2026-12-03T17:19:25Z",
   "packages": [
     {
       "id": "tf-lib",
@@ -99,7 +99,7 @@
     {
       "id": "mudlet-lua",
       "title": "Mudlet's Lua library",
-      "summary": "Mudlet's Lua library (Mudlet-4.22.0), unmodified, for a world's Lua in Mudlet mode",
+      "summary": "Mudlet's Lua library (Mudlet-5.1.2) with its translations, unmodified, for a world's Lua in Mudlet mode",
       "kind": "library",
       "lang": "lua",
       "owner": {
