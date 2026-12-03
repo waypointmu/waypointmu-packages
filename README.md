@@ -15,7 +15,7 @@ The design is `docs/design/11-package-repository.md` in [waypointmu](https://git
 
 ## Status
 
-The first entry is `tf-lib` (the TinyFugue library, from waypointmu-libs). Planned next: `cmcp-0.2` (the CMCP 0.2 interpreter, also built into every WaypointMU build) and `object-editor` (the MUSH object editor as a QuickJS extension). The registry keys are in `keys.json` (`current` signs; `next` is pinned in clients for the next rotation). `manifest.json.sig` is signed with the current key. After a merge to main, the `sign` workflow re-signs in the protected `registry-signing` environment, once its `REGISTRY_SIGNING_KEY` secret is set.
+The entries are libraries from waypointmu-libs (`kind: "library"`): `tf-lib` (the TinyFugue library), `cmcp-0.2` (the CMCP 0.2 client extension), `wpmu-ui` (the UI API) and `mudlet-lua` (Mudlet's Lua library). Planned next: `object-editor` (the MUSH object editor as a QuickJS extension). The registry keys are in `keys.json` (`current` signs; `next` is pinned in clients for the next rotation). `manifest.json.sig` is signed with the current key. After a merge to main, the `sign` workflow re-signs in the protected `registry-signing` environment, once its `REGISTRY_SIGNING_KEY` secret is set.
 
 ## Checking locally
 
