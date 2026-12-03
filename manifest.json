@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-03T17:19:25Z",
+  "updated": "2026-12-03T18:47:01Z",
   "packages": [
     {
       "id": "tf-lib",
@@ -125,6 +125,38 @@
       ],
       "licence": "GPL-2.0-or-later (Mudlet), MIT third-party files",
       "homepage": "https://github.com/itsnotyoutoday/waypointmu-libs/tree/main/mudlet-lua",
+      "status": "active",
+      "yanked": []
+    },
+    {
+      "id": "cairn-tf",
+      "title": "cairn-tf",
+      "summary": "WaypointMU's own TF library: the boot layer of both clients (stdlib.wpmu.tf, stdlib.wpmu-tui.tf, stdlib.wpmu-gui.tf) and wpmu's panel keys",
+      "kind": "library",
+      "lang": "tf",
+      "owner": {
+        "name": "itsnotyoutoday",
+        "url": "https://github.com/itsnotyoutoday"
+      },
+      "keys": [
+        {
+          "id": "registry-2026",
+          "ed25519": "UWSO44+4okDVEt+J5hFfHgiCPk1RI871hebehFo1k0g=",
+          "since": "2026-12-03"
+        }
+      ],
+      "source": {
+        "manifest": "https://raw.githubusercontent.com/itsnotyoutoday/waypointmu-libs/main/cairn-tf/owner.json"
+      },
+      "builtin": false,
+      "games": [],
+      "tags": [
+        "tf",
+        "startup",
+        "library"
+      ],
+      "licence": "GPL-3.0-or-later",
+      "homepage": "https://github.com/itsnotyoutoday/waypointmu-libs/tree/main/cairn-tf",
       "status": "active",
       "yanked": []
     }
