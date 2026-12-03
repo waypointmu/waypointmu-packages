@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-02T23:55:08Z",
+  "updated": "2026-12-03T03:14:33Z",
   "packages": [
     {
       "id": "tf-lib",
@@ -30,6 +30,101 @@
       ],
       "licence": "GPL (TinyFugue)",
       "homepage": "https://github.com/itsnotyoutoday/waypointmu-libs/tree/main/tf-lib",
+      "status": "active",
+      "yanked": []
+    },
+    {
+      "id": "cmcp-0.2",
+      "title": "CMCP 0.2 client extension",
+      "summary": "The CMCP 0.2 client (gate Cobra 2) as a QuickJS library: definitions, layout packs and live data drawn through the window manager",
+      "kind": "library",
+      "lang": "js",
+      "owner": {
+        "name": "itsnotyoutoday",
+        "url": "https://github.com/itsnotyoutoday"
+      },
+      "keys": [
+        {
+          "id": "registry-2026",
+          "ed25519": "UWSO44+4okDVEt+J5hFfHgiCPk1RI871hebehFo1k0g=",
+          "since": "2026-12-02"
+        }
+      ],
+      "source": {
+        "manifest": "https://raw.githubusercontent.com/itsnotyoutoday/waypointmu-libs/main/cmcp-0.2/owner.json"
+      },
+      "builtin": false,
+      "games": [],
+      "tags": [
+        "cmcp",
+        "gmcp",
+        "library"
+      ],
+      "licence": "GPL-3.0-or-later",
+      "homepage": "https://github.com/itsnotyoutoday/waypointmu-libs/tree/main/cmcp-0.2",
+      "status": "active",
+      "yanked": []
+    },
+    {
+      "id": "wpmu-ui",
+      "title": "WaypointMU UI API",
+      "summary": "The object-oriented UI API (wpmu.ui: screens, windows, elements, binding, themes) as a JavaScript library over the window manager",
+      "kind": "library",
+      "lang": "js",
+      "owner": {
+        "name": "itsnotyoutoday",
+        "url": "https://github.com/itsnotyoutoday"
+      },
+      "keys": [
+        {
+          "id": "registry-2026",
+          "ed25519": "UWSO44+4okDVEt+J5hFfHgiCPk1RI871hebehFo1k0g=",
+          "since": "2026-12-02"
+        }
+      ],
+      "source": {
+        "manifest": "https://raw.githubusercontent.com/itsnotyoutoday/waypointmu-libs/main/wpmu-ui/owner.json"
+      },
+      "builtin": false,
+      "games": [],
+      "tags": [
+        "ui",
+        "library"
+      ],
+      "licence": "GPL-3.0-or-later",
+      "homepage": "https://github.com/itsnotyoutoday/waypointmu-libs/tree/main/wpmu-ui",
+      "status": "active",
+      "yanked": []
+    },
+    {
+      "id": "mudlet-lua",
+      "title": "Mudlet's Lua library",
+      "summary": "Mudlet's Lua library (Mudlet-4.22.0), unmodified, for a world's Lua in Mudlet mode",
+      "kind": "library",
+      "lang": "lua",
+      "owner": {
+        "name": "itsnotyoutoday",
+        "url": "https://github.com/itsnotyoutoday"
+      },
+      "keys": [
+        {
+          "id": "registry-2026",
+          "ed25519": "UWSO44+4okDVEt+J5hFfHgiCPk1RI871hebehFo1k0g=",
+          "since": "2026-12-02"
+        }
+      ],
+      "source": {
+        "manifest": "https://raw.githubusercontent.com/itsnotyoutoday/waypointmu-libs/main/mudlet-lua/owner.json"
+      },
+      "builtin": false,
+      "games": [],
+      "tags": [
+        "mudlet",
+        "lua",
+        "library"
+      ],
+      "licence": "GPL-2.0-or-later (Mudlet), MIT third-party files",
+      "homepage": "https://github.com/itsnotyoutoday/waypointmu-libs/tree/main/mudlet-lua",
       "status": "active",
       "yanked": []
     }
