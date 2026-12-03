@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-03T04:24:43Z",
+  "updated": "2026-12-03T06:05:04Z",
   "packages": [
     {
       "id": "tf-lib",
@@ -35,8 +35,8 @@
     },
     {
       "id": "cmcp-0.2",
-      "title": "CMCP 0.2 client extension",
-      "summary": "The CMCP 0.2 client (gate Cobra 2) as a QuickJS library: definitions, layout packs and live data, interpreted for the host's cell renderer or drawn through the window manager",
+      "title": "CMCP 0.2 presentation",
+      "summary": "The CMCP 0.2 presentation as a QuickJS library over the engine's CMCP core: definitions and JSON layout packs to widget trees, bindings and pack actions, for the host's cell renderer or the window manager",
       "kind": "library",
       "lang": "js",
       "owner": {
