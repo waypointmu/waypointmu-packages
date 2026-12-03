@@ -1,1 +1,1 @@
-{"alg":"ed25519","key":"registry-2026","sig":"9rAJmBt55TI2t4CUZ6N9GeP9VpvJrsldOf7WrDvN5D1oKCt6HhhW3huKouZEWL/P36ej1rtsEEpq6BiePDLjBQ=="}
+{"alg":"ed25519","key":"registry-2026","sig":"2X6xHlWvUQPZ0wbxSBn0kPZpxyg15FBoiwLfYzJKoFAjW/99aA0+wVyN0FE7uBr0uR2R+fmrtbygWMPznZ/HAw=="}
