@@ -159,6 +159,37 @@
       "homepage": "https://github.com/itsnotyoutoday/waypointmu-libs/tree/main/cairn-tf",
       "status": "active",
       "yanked": []
+    },
+    {
+      "id": "help",
+      "title": "WaypointMU help",
+      "summary": "The help both clients show: topics with a front-end key (wpmu's paged terminal help, the WaypointMU Client's help window) and per-topic versions",
+      "kind": "library",
+      "lang": "md",
+      "owner": {
+        "name": "itsnotyoutoday",
+        "url": "https://github.com/itsnotyoutoday"
+      },
+      "keys": [
+        {
+          "id": "registry-2026",
+          "ed25519": "UWSO44+4okDVEt+J5hFfHgiCPk1RI871hebehFo1k0g=",
+          "since": "2026-12-02"
+        }
+      ],
+      "source": {
+        "manifest": "https://raw.githubusercontent.com/itsnotyoutoday/waypointmu-libs/main/help/owner.json"
+      },
+      "builtin": false,
+      "games": [],
+      "tags": [
+        "help",
+        "library"
+      ],
+      "licence": "GPL-3.0-or-later",
+      "homepage": "https://github.com/itsnotyoutoday/waypointmu-libs/tree/main/help",
+      "status": "active",
+      "yanked": []
     }
   ]
 }
