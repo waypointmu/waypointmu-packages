@@ -11,7 +11,7 @@ A new release never needs a pull request here: the owner updates their own manif
 
 The client checks the registry signature, then the owner manifest's signature against the key pinned here, then each file's sha256, shows the permissions, and installs into the sandbox. Packages arrive as a `.wpk` release (tar+zstd) or as plain files at a pinned commit.
 
-The design is `docs/design/11-package-repository.md` in [waypointmu](https://github.com/itsnotyoutoday/waypointmu).
+The design is `docs/design/11-package-repository.md` in [waypointmu](https://github.com/waypointmu/waypointmu).
 
 ## Status
 

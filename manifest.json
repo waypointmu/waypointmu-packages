@@ -9,8 +9,8 @@
       "kind": "library",
       "lang": "tf",
       "owner": {
-        "name": "itsnotyoutoday",
-        "url": "https://github.com/itsnotyoutoday"
+        "name": "waypointmu",
+        "url": "https://github.com/waypointmu"
       },
       "keys": [
         {
@@ -20,7 +20,7 @@
         }
       ],
       "source": {
-        "manifest": "https://raw.githubusercontent.com/itsnotyoutoday/waypointmu-libs/main/tf-lib/owner.json"
+        "manifest": "https://raw.githubusercontent.com/waypointmu/waypointmu-libs/main/tf-lib/owner.json"
       },
       "builtin": false,
       "games": [],
@@ -29,7 +29,7 @@
         "library"
       ],
       "licence": "GPL (TinyFugue)",
-      "homepage": "https://github.com/itsnotyoutoday/waypointmu-libs/tree/main/tf-lib",
+      "homepage": "https://github.com/waypointmu/waypointmu-libs/tree/main/tf-lib",
       "status": "active",
       "yanked": []
     },
@@ -40,8 +40,8 @@
       "kind": "library",
       "lang": "js",
       "owner": {
-        "name": "itsnotyoutoday",
-        "url": "https://github.com/itsnotyoutoday"
+        "name": "waypointmu",
+        "url": "https://github.com/waypointmu"
       },
       "keys": [
         {
@@ -51,7 +51,7 @@
         }
       ],
       "source": {
-        "manifest": "https://raw.githubusercontent.com/itsnotyoutoday/waypointmu-libs/main/cmcp-0.2/owner.json"
+        "manifest": "https://raw.githubusercontent.com/waypointmu/waypointmu-libs/main/cmcp-0.2/owner.json"
       },
       "builtin": false,
       "games": [],
@@ -61,7 +61,7 @@
         "library"
       ],
       "licence": "GPL-3.0-or-later",
-      "homepage": "https://github.com/itsnotyoutoday/waypointmu-libs/tree/main/cmcp-0.2",
+      "homepage": "https://github.com/waypointmu/waypointmu-libs/tree/main/cmcp-0.2",
       "status": "active",
       "yanked": []
     },
@@ -72,8 +72,8 @@
       "kind": "library",
       "lang": "js",
       "owner": {
-        "name": "itsnotyoutoday",
-        "url": "https://github.com/itsnotyoutoday"
+        "name": "waypointmu",
+        "url": "https://github.com/waypointmu"
       },
       "keys": [
         {
@@ -83,7 +83,7 @@
         }
       ],
       "source": {
-        "manifest": "https://raw.githubusercontent.com/itsnotyoutoday/waypointmu-libs/main/wpmu-ui/owner.json"
+        "manifest": "https://raw.githubusercontent.com/waypointmu/waypointmu-libs/main/wpmu-ui/owner.json"
       },
       "builtin": false,
       "games": [],
@@ -92,7 +92,7 @@
         "library"
       ],
       "licence": "GPL-3.0-or-later",
-      "homepage": "https://github.com/itsnotyoutoday/waypointmu-libs/tree/main/wpmu-ui",
+      "homepage": "https://github.com/waypointmu/waypointmu-libs/tree/main/wpmu-ui",
       "status": "active",
       "yanked": []
     },
@@ -103,8 +103,8 @@
       "kind": "library",
       "lang": "lua",
       "owner": {
-        "name": "itsnotyoutoday",
-        "url": "https://github.com/itsnotyoutoday"
+        "name": "waypointmu",
+        "url": "https://github.com/waypointmu"
       },
       "keys": [
         {
@@ -114,7 +114,7 @@
         }
       ],
       "source": {
-        "manifest": "https://raw.githubusercontent.com/itsnotyoutoday/waypointmu-libs/main/mudlet-lua/owner.json"
+        "manifest": "https://raw.githubusercontent.com/waypointmu/waypointmu-libs/main/mudlet-lua/owner.json"
       },
       "builtin": false,
       "games": [],
@@ -124,7 +124,7 @@
         "library"
       ],
       "licence": "GPL-2.0-or-later (Mudlet), MIT third-party files",
-      "homepage": "https://github.com/itsnotyoutoday/waypointmu-libs/tree/main/mudlet-lua",
+      "homepage": "https://github.com/waypointmu/waypointmu-libs/tree/main/mudlet-lua",
       "status": "active",
       "yanked": []
     },
@@ -135,8 +135,8 @@
       "kind": "library",
       "lang": "tf",
       "owner": {
-        "name": "itsnotyoutoday",
-        "url": "https://github.com/itsnotyoutoday"
+        "name": "waypointmu",
+        "url": "https://github.com/waypointmu"
       },
       "keys": [
         {
@@ -146,7 +146,7 @@
         }
       ],
       "source": {
-        "manifest": "https://raw.githubusercontent.com/itsnotyoutoday/waypointmu-libs/main/cairn-tf/owner.json"
+        "manifest": "https://raw.githubusercontent.com/waypointmu/waypointmu-libs/main/cairn-tf/owner.json"
       },
       "builtin": false,
       "games": [],
@@ -156,7 +156,7 @@
         "library"
       ],
       "licence": "GPL-3.0-or-later",
-      "homepage": "https://github.com/itsnotyoutoday/waypointmu-libs/tree/main/cairn-tf",
+      "homepage": "https://github.com/waypointmu/waypointmu-libs/tree/main/cairn-tf",
       "status": "active",
       "yanked": []
     },
@@ -167,8 +167,8 @@
       "kind": "library",
       "lang": "md",
       "owner": {
-        "name": "itsnotyoutoday",
-        "url": "https://github.com/itsnotyoutoday"
+        "name": "waypointmu",
+        "url": "https://github.com/waypointmu"
       },
       "keys": [
         {
@@ -178,7 +178,7 @@
         }
       ],
       "source": {
-        "manifest": "https://raw.githubusercontent.com/itsnotyoutoday/waypointmu-libs/main/help/owner.json"
+        "manifest": "https://raw.githubusercontent.com/waypointmu/waypointmu-libs/main/help/owner.json"
       },
       "builtin": false,
       "games": [],
@@ -187,7 +187,7 @@
         "library"
       ],
       "licence": "GPL-3.0-or-later",
-      "homepage": "https://github.com/itsnotyoutoday/waypointmu-libs/tree/main/help",
+      "homepage": "https://github.com/waypointmu/waypointmu-libs/tree/main/help",
       "status": "active",
       "yanked": []
     }
