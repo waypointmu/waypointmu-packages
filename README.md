@@ -18,6 +18,11 @@ The design is `docs/design/11-package-repository.md` in [waypointmu](https://git
 Every package is in [`packages/`](packages/) under its name and version. Clients fetch the same files from `blob/`
 (named by checksum) and check them against the signed index.
 
+## Licences
+
+This repository has no licence of its own. Each package carries its own licence, named in its manifest and in
+`index.json`.
+
 ## Status
 
 The entries are libraries from waypointmu-libs (`kind: "library"`): `tf-lib` (the TinyFugue library), `cmcp-0.2` (the CMCP 0.2 client extension), `wpmu-ui` (the UI API), `mudlet-lua` (Mudlet's Lua library) and `cairn-tf` (WaypointMU's TF library, the boot layer of both clients). Planned next: `object-editor` (the MUSH object editor as a QuickJS extension). The registry keys are in `keys.json` (`current` signs; `next` is pinned in clients for the next rotation). `manifest.json.sig` is signed with the current key. After a merge to main, the `sign` workflow re-signs in the protected `registry-signing` environment, once its `REGISTRY_SIGNING_KEY` secret is set.
