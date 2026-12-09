@@ -1,0 +1,3 @@
+# Root fingerprints of authority gmcp-test. Check these against a second place before trusting a root file.
+version 1  expires 2027-12-09T18:05:14Z  file sha256 722ef49d52d7cb8fb0af0500ddb567686b7a135ac616265877b8881b0def6635
+  root key id 6fa6582cc509ddb9fabf9ef6daf5d84c7cdc6a0e71bf13f53e5c598c7837bbf9  ed25519:ti5g2jqd7UWFfca+59ZxEfXdZcAHghcH67X7AmMvCEw=

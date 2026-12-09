@@ -1,0 +1,2 @@
+# one key per line: public key, name, details (the format of a game's trust file)
+ed25519:BJmY7emcXEKdcn89Cyda9eZJC0hXMRUWnA6I7Jagh4k=  test-signer  (other, active, id cd44f4253b81c3b78f418c19075216aed2fed6f004719698ba5b289cccd50ccb)

@@ -1,0 +1,6 @@
+# one key per line: public key, name, details (the format of a game's trust file)
+ed25519:T2GgEfFiyTRMK7fU4cbpoUOr+aaDaKkwNQcOuBZISuU=  cobramush  (intermediary, active, id 4c092f5ccab6fe0f1664c3815bb3f509e41fa07355a24d98fa28af2daf5e10a2)
+ed25519:sHVM/y0tnoRn/XueQyTZB+0tvFSwlAIgvIlYxnspQOk=  cobramush-package  (gmcp-package, active, id c3b7be2f7aa3965fdfe815f9103eb0d67b465b7aa1f65e391f56495a5850e50d)
+ed25519:DUZAxS/bXcef9uCQ0P6xbg5xTdP21wq3OWNe/VJd4Dk=  gmcp-release  (release, active, id a77b7d28924fec280c395709be10a7b6bbb265cefd3995819c7bd1df4902a2d1)
+ed25519:SOcuAPMGp3ID3WAqc4idoawxy0U4mKYm0kYs/802dh8=  waypoint  (intermediary, active, id 09d51c5f4378759be4a059931344afdd988af1dff4544485b4d5b1ea3c620771)
+ed25519:lrxJZTD4c/b3ZNoLGYccK4ihj0+8ZCBinaKameYtN0g=  wp-default-packages  (wp-default, active, id 73135d93e8ea10a6d358e51dbf55182af8ad8b0bc47577b4682366d030908bb3)
