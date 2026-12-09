@@ -9,7 +9,7 @@ The main WaypointMU package repository: every WaypointMU package lives here, sig
 
 ## Packages
 
-Libraries: `tf-lib`, `cairn-tf`, `cairn-lua`, `cairn-js`, `mudlet-lua`, `wpmu-ui`. Docs: `help`. Worlds: `object-editor` (the MUSH object editor).
+Libraries: `tf-lib`, `cairn-tf`, `cairn-lua`, `cairn-js`, `mudlet-lua`. Docs: `help`. Worlds: `object-editor` (the MUSH object editor).
 All are in the `waypointmu/*` namespace.
 
 ## Licences
